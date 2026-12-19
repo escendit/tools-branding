@@ -22,5 +22,5 @@ jobs:
   # Runs reusable workflow (utility-update-labels.yml on the main branch) from keystone repository
   create-labels:
     name: "Update Labels"
-    uses: escendit/keystone/.github/workflows/utility-update-labels.yml@main
+    uses: escendit/keystone/.github/workflows/utility-update-labels.yml@ed6fbd2753e2371f8438e343b11dfb2fe27dde16 # main
     secrets: inherit
